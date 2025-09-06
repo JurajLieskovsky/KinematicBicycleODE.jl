@@ -2,3 +2,9 @@ name = "KinematicBicycleODE"
 uuid = "81172ed7-343d-4478-9a8a-7290680144d4"
 authors = ["Juraj Lieskovský <lieskovsky.juraj@gmail.com>"]
 version = "0.1.0"
+
+[deps]
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+
+[compat]
+StaticArrays = "1.9.15"
